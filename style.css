@@ -221,3 +221,46 @@ span {
 
 }
 
+#clear .clear-container {
+    width: 70%;
+    max-width: 1360px;
+    margin: 0 auto;
+    text-align: center;
+    background-color: #F7F6F2;
+    padding: 131px 156px;
+    margin-top: 120px;
+    margin-bottom: 120px;
+    border-radius: 10px;
+    align-items: center;
+}
+
+
+
+.clear-container .section-heading {
+    width: 100%;
+    text-align: center;
+    margin: 0 auto;;
+}
+
+.clear-container .section-heading h2 {
+    font-size: 40px;
+    line-height: 30px;
+    padding-top: 60px;
+    color: #001931;
+
+}
+.clear-container .section-heading p {
+    font-size: 16px;
+    margin-bottom: 30px;
+    line-height: 30px;
+    color: #757575;
+    padding-top: 16px ;
+
+}
+.clear-container .info-clear p {
+    font-size: 16px;
+    margin-bottom: 30px;
+    line-height: 30px;
+    color: #757575;
+    padding-top: 16px ;
+}
