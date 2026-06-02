@@ -12,7 +12,7 @@ header {
     height: 720px;
     width: 1920px;
     margin: 0 auto;
-    background: url("../assets/hero-bg.png");
+    background: url("./assets/hero-bg.png");
     background-repeat: no-repeat;
     background-size: cover;
 }
