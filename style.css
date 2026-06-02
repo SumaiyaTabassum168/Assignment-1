@@ -60,3 +60,48 @@ nav .menu a {
     cursor: pointer;
     margin-left: 3px;
 }
+
+#banner{
+    width: 1600px;
+    height:674px;
+    padding: 220px 120px 180px 120px;
+}
+#banner .banner-content{
+    width: 70%;
+    max-width: 1360px;
+    margin: 0 auto;
+    text-align: center;
+    align-items: center;
+}
+.banner-content .section-heading h3{
+ font-size: 18px;
+ height: 35px;
+ background-color: white;
+ margin:0 auto;
+ width: 225px;
+ max-width: 225px;
+ display: flex;
+ gap: 5px;
+ align-items: center;
+ color: #30B868;
+border-radius: 1000px;
+ justify-content: center;
+}
+.banner-content .section-heading h1 {
+    font-size: 79px;
+    color: white;
+
+}
+.banner-content .section-heading p {
+    max-width: 700px;
+    line-height: 24px;
+    font-size: 18px;
+    align-items: center;
+    text-align: center;
+    margin: 0 auto;
+    letter-spacing: 0px;
+    color: white;
+}
+span {
+    color: #30B868;
+}
